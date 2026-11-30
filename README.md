@@ -2,51 +2,49 @@
 
 ![image](https://github.com/user-attachments/assets/6cf7969b-7896-4ae2-b493-1d42ae4d9b94)
 
-**Exercice 2 : Une page en flexbox** (Devoir réalisé dans le cadre de la formation webmaster - ESECAD)
+## Présentation du projet
 
-## Objectif
+Projet réalisé dans le cadre de la formation Webmaster à l'ESECAD.
 
-Vous devez réaliser le gabarit de la page suivante :
-Écran de 1940 px
-![image](https://github.com/user-attachments/assets/fe6325c2-510a-4768-a53d-204c4e408643)
+L'objectif était de créer et d'intégrer une page web responsive à partir de maquettes graphiques et d'un cahier des charges technique.
 
-Ecran de 800px
-![image](https://github.com/user-attachments/assets/199f1817-7ad0-40f7-ae5b-9bdb0e6f0ef6)
+La particularité de ce projet repose sur l'utilisation exclusive de Flexbox pour organiser les différents éléments de la page et adapter leur disposition aux différentes tailles d'écran.
 
-## Consignes
+## Fonctionnalités développées
 
-1 - Utilisation exclusive du modèle flexbox.
+- Intégration d'une page web en HTML et CSS.
+- Création d'une mise en page reposant exclusivement sur Flexbox.
+- Adaptation de l'affichage aux différentes tailles d'écran.
+- Organisation des contenus en colonnes.
+- Intégration de contenus éditoriaux et d'illustrations.
+- Personnalisation des liens.
+- Intégration du logo et des éléments graphiques.
+- Création d'effets visuels au survol.
+- Personnalisation du pied de page.
+- Respect de la charte graphique fournie.
 
-2 - Tailles
+## Technologies et outils utilisés
 
-![image](https://github.com/user-attachments/assets/c9a4f99a-f361-4ff3-89f5-e8ea45d8183f)
+- HTML5
+- CSS3
+- Flexbox
+- Git et GitHub
+- GitHub Pages
 
-3 - Couleurs
+## Compétences mobilisées
 
-![image](https://github.com/user-attachments/assets/6c7adaa9-6bd3-4bff-9ea8-a30befaedf9e)
+- Intégration web à partir de maquettes graphiques.
+- Structuration du contenu HTML.
+- Création de mises en page avec Flexbox.
+- Responsive Design.
+- Organisation et alignement des éléments.
+- Création d'effets visuels.
+- Respect d'un cahier des charges.
+- Organisation des ressources graphiques.
+- Versionnement du code source.
+- Déploiement d'un site web statique.
 
-Point important : Tous les textes en bleu sont des liens sauf les légendes des images des têtes de colonnes.
+## Installation
 
-4 - Le logo
-
-![image](https://github.com/user-attachments/assets/0e2a1c62-a24e-45bb-9e5c-df6697f04ce6)
-
-Au roll-over, le logo et le texte sont plus clairs
-
-![image](https://github.com/user-attachments/assets/bf2cc889-72d2-4095-beab-2616155111d4)
-
-5 - Images des articles
-
-![image](https://github.com/user-attachments/assets/94eaff8f-6852-4e5a-8cd1-adfe73c0bdd4)
-
-6 - Images du footer
-
-![image](https://github.com/user-attachments/assets/732a92ea-9d3e-4027-aef0-5fbab41cabd5)
-
-Au roll-over, les icônes sont plus claires
-
-![image](https://github.com/user-attachments/assets/2a1949ff-9777-4034-9d6c-890b1d58460e)
-
-## Réalisation
-
-[Le site "Street Life" final en ligne](https://vanessafauvet.github.io/Street-life/)
+1. Cloner ou télécharger ce dépôt.
+2. Ouvrir le fichier `index.html` dans un navigateur web.
